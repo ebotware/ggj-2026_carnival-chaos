@@ -1,0 +1,116 @@
+[gd_scene format=3 uid="uid://q8k8a15n41es"]
+
+[ext_resource type="Theme" uid="uid://dixxe4di7k652" path="res://main_theme.tres" id="1_7s2fk"]
+[ext_resource type="Script" uid="uid://058dfivq1vjg" path="res://ui_scene.gd" id="1_y37xc"]
+[ext_resource type="Texture2D" uid="uid://b7qu2t3w8c7cg" path="res://sprites/silenzio.png" id="3_3thnl"]
+
+[sub_resource type="Theme" id="Theme_y37xc"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_y37xc"]
+
+[node name="CanvasLayer" type="CanvasLayer" unique_id=1639099665 node_paths=PackedStringArray("btn")]
+script = ExtResource("1_y37xc")
+btn = NodePath("MessagePanel/Button")
+
+[node name="PauseOverlay" type="Panel" parent="." unique_id=790240185]
+visible = false
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_vertical = 4
+
+[node name="TimerPanel" type="Panel" parent="." unique_id=2035674094]
+visible = false
+custom_minimum_size = Vector2(100, 0)
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -79.5
+offset_top = -109.0
+offset_right = 79.5
+grow_horizontal = 2
+grow_vertical = 0
+size_flags_vertical = 8
+theme = ExtResource("1_7s2fk")
+
+[node name="Label" type="Label" parent="TimerPanel" unique_id=1972090113]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = SubResource("Theme_y37xc")
+theme_override_font_sizes/font_size = 60
+text = "15"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="MessagePanel" type="Panel" parent="." unique_id=929733020]
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 113.0
+grow_horizontal = 2
+
+[node name="Button" type="Button" parent="MessagePanel" unique_id=447391207]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_bottom = -1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1_7s2fk")
+theme_override_font_sizes/font_size = 50
+text = "Clicca per cominciare!"
+
+[node name="SilenceTextureRect" type="TextureRect" parent="MessagePanel/Button" unique_id=80140149]
+visible = false
+layout_mode = 1
+anchors_preset = 11
+anchor_left = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -127.0
+grow_horizontal = 0
+grow_vertical = 2
+texture = ExtResource("3_3thnl")
+expand_mode = 1
+
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=23824834]
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -73.0
+grow_horizontal = 2
+grow_vertical = 0
+size_flags_horizontal = 0
+size_flags_vertical = 8
+
+[node name="Button" type="Button" parent="HBoxContainer" unique_id=1006550838]
+visible = false
+custom_minimum_size = Vector2(220, 0)
+layout_mode = 2
+size_flags_horizontal = 0
+theme = ExtResource("1_7s2fk")
+theme_override_constants/line_spacing = 0
+theme_override_font_sizes/font_size = 40
+text = "Pausa"
+
+[node name="VSeparator2" type="VSeparator" parent="HBoxContainer" unique_id=67260561]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/separator = SubResource("StyleBoxEmpty_y37xc")
+
+[node name="Button2" type="Button" parent="HBoxContainer" unique_id=1623547848]
+visible = false
+layout_mode = 2
+size_flags_horizontal = 0
+theme = ExtResource("1_7s2fk")
+theme_override_font_sizes/font_size = 40
+text = "Nuova partita"

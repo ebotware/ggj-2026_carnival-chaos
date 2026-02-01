@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://bausnyiyjejq7"]
+
+[ext_resource type="PackedScene" uid="uid://1dw3rdsyahs" path="res://street_scene.tscn" id="1_0f027"]
+[ext_resource type="Script" uid="uid://01jtni6rmt0b" path="res://main_scene.gd" id="1_gyfs4"]
+[ext_resource type="PackedScene" uid="uid://q8k8a15n41es" path="res://ui_scene.tscn" id="2_2c62f"]
+
+[node name="MainScene" type="Node2D" unique_id=980002154 node_paths=PackedStringArray("uiscene", "sScene", "audio")]
+script = ExtResource("1_gyfs4")
+uiscene = NodePath("CanvasLayer")
+sScene = NodePath("StreetScene")
+audio = NodePath("AudioStreamPlayer")
+
+[node name="StreetScene" parent="." unique_id=1439666622 instance=ExtResource("1_0f027")]
+position = Vector2(0, 245)
+
+[node name="CanvasLayer" parent="." unique_id=1639099665 instance=ExtResource("2_2c62f")]
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1757802996]
+
+[node name="Timer" type="Timer" parent="." unique_id=430077185]
+wait_time = 600.0

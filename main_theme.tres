@@ -1,0 +1,7 @@
+[gd_resource type="Theme" format=3 uid="uid://dixxe4di7k652"]
+
+[ext_resource type="FontFile" uid="uid://dygt3lwndol8v" path="res://fonts/Chewy-Regular.ttf" id="1_470mv"]
+
+[resource]
+Button/fonts/font = ExtResource("1_470mv")
+Label/fonts/font = ExtResource("1_470mv")

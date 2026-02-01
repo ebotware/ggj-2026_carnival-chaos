@@ -1,0 +1,72 @@
+[gd_scene format=3 uid="uid://cts2w3iykclfq"]
+
+[ext_resource type="Texture2D" uid="uid://bbf8ohvjhjvor" path="res://carro_a.png" id="1_5agyd"]
+[ext_resource type="Script" uid="uid://6dpeggv7vxbr" path="res://carnival_float.gd" id="1_pp7rx"]
+[ext_resource type="Texture2D" uid="uid://cwu0xeyvaklok" path="res://mask_2.png" id="2_pp7rx"]
+
+[node name="Node2D" type="Node2D" unique_id=633910363]
+script = ExtResource("1_pp7rx")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1079366952]
+texture = ExtResource("1_5agyd")
+centered = false
+
+[node name="p6" type="Node2D" parent="." unique_id=172589376]
+visible = false
+position = Vector2(173, 153)
+
+[node name="Sprite2D" type="Sprite2D" parent="p6" unique_id=425087332]
+texture = ExtResource("2_pp7rx")
+
+[node name="p7" type="Node2D" parent="." unique_id=1464476595]
+visible = false
+position = Vector2(383, 152)
+
+[node name="Sprite2D2" type="Sprite2D" parent="p7" unique_id=1126224234]
+texture = ExtResource("2_pp7rx")
+
+[node name="p8" type="Node2D" parent="." unique_id=1162147618]
+visible = false
+position = Vector2(172, 356)
+
+[node name="Sprite2D3" type="Sprite2D" parent="p8" unique_id=805705587]
+texture = ExtResource("2_pp7rx")
+
+[node name="p9" type="Node2D" parent="." unique_id=1339024617]
+visible = false
+position = Vector2(388, 353)
+
+[node name="Sprite2D3" type="Sprite2D" parent="p9" unique_id=253676559]
+texture = ExtResource("2_pp7rx")
+
+[node name="p10" type="Node2D" parent="." unique_id=1076625056]
+visible = false
+position = Vector2(638, 155)
+
+[node name="Sprite2D3" type="Sprite2D" parent="p10" unique_id=2119346333]
+texture = ExtResource("2_pp7rx")
+
+[node name="p11" type="Node2D" parent="." unique_id=373036688]
+visible = false
+position = Vector2(855, 154)
+
+[node name="Sprite2D3" type="Sprite2D" parent="p11" unique_id=284211782]
+texture = ExtResource("2_pp7rx")
+
+[node name="p12" type="Node2D" parent="." unique_id=737553210]
+visible = false
+position = Vector2(634, 348)
+
+[node name="Sprite2D3" type="Sprite2D" parent="p12" unique_id=1622876719]
+texture = ExtResource("2_pp7rx")
+
+[node name="p13" type="Node2D" parent="." unique_id=1164523355]
+visible = false
+position = Vector2(845, 349)
+
+[node name="Sprite2D3" type="Sprite2D" parent="p13" unique_id=52728682]
+texture = ExtResource("2_pp7rx")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=222040279]
+position = Vector2(500, 250)
+zoom = Vector2(0.58, 0.58)
